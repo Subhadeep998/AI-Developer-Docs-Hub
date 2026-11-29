@@ -481,6 +481,12 @@
  ],
  "ollama/ollama": [
   {
+   "tag": "v0.40.20-rc0",
+   "date": "2026-11-28",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+   "pre": true
+  },
+  {
    "tag": "v0.40.19",
    "date": "2026-11-26",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
@@ -490,12 +496,6 @@
    "tag": "v0.40.18",
    "date": "2026-11-24",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
-   "pre": false
-  },
-  {
-   "tag": "v0.40.17",
-   "date": "2026-11-10",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17",
    "pre": false
   }
  ],
