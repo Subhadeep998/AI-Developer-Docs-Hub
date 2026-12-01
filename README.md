@@ -28,14 +28,14 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
+| 2026-12-01 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v0.26.2**](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) | OpenAI |
+| 2026-12-01 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.2.25**](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) | Open-source ecosystem |
+| 2026-12-01 | [huggingface/transformers](https://github.com/huggingface/transformers) | [**v5.25.0**](https://github.com/huggingface/transformers/releases/tag/v5.25.0) | Open-source ecosystem |
+| 2026-12-01 | [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**sdk-v1.16.0**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0) | Anthropic |
+| 2026-12-01 | [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.16.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0) | Anthropic |
 | 2026-11-30 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | [**v2.22.0**](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) | Google |
 | 2026-11-30 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.61.0**](https://github.com/openai/openai-python/releases/tag/v3.61.0) | OpenAI |
-| 2026-11-30 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v0.26.1**](https://github.com/openai/openai-agents-python/releases/tag/v0.26.1) | OpenAI |
 | 2026-11-30 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.333**](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) | Anthropic |
-| 2026-11-30 | [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**vertex-sdk-v1.1.4**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4) | Anthropic |
-| 2026-11-30 | [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.15.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0) | Anthropic |
-| 2026-11-28 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.20-rc0**](https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0) | Open-source ecosystem |
-| 2026-11-26 | [meta-llama/llama-stack](https://github.com/meta-llama/llama-stack) | [**v2.0.0**](https://github.com/ogx-ai/ogx/releases/tag/v2.0.0) | Meta |
 <!-- highlights:end -->
 
 <p align="right"><a href="RELEASES.md"><b>All releases →</b></a></p>
