@@ -28,14 +28,14 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
+| 2026-11-30 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | [**v2.22.0**](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) | Google |
+| 2026-11-30 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.61.0**](https://github.com/openai/openai-python/releases/tag/v3.61.0) | OpenAI |
+| 2026-11-30 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v0.26.1**](https://github.com/openai/openai-agents-python/releases/tag/v0.26.1) | OpenAI |
+| 2026-11-30 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.333**](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) | Anthropic |
+| 2026-11-30 | [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**vertex-sdk-v1.1.4**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4) | Anthropic |
+| 2026-11-30 | [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.15.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0) | Anthropic |
 | 2026-11-28 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.20-rc0**](https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0) | Open-source ecosystem |
-| 2026-11-26 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.60.0**](https://github.com/openai/openai-python/releases/tag/v3.60.0) | OpenAI |
 | 2026-11-26 | [meta-llama/llama-stack](https://github.com/meta-llama/llama-stack) | [**v2.0.0**](https://github.com/ogx-ai/ogx/releases/tag/v2.0.0) | Meta |
-| 2026-11-25 | [microsoft/vscode](https://github.com/microsoft/vscode) | [**1.148.0**](https://github.com/microsoft/vscode/releases/tag/1.148.0) | Microsoft |
-| 2026-11-25 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**cli==0.4.44**](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44) | Open-source ecosystem |
-| 2026-11-25 | [google/adk-python](https://github.com/google/adk-python) | [**v2.15.1**](https://github.com/google/adk-python/releases/tag/v2.15.1) | Google |
-| 2026-11-25 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.332**](https://github.com/anthropics/claude-code/releases/tag/v2.1.332) | Anthropic |
-| 2026-11-25 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.189**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.189) | Anthropic |
 <!-- highlights:end -->
 
 <p align="right"><a href="RELEASES.md"><b>All releases →</b></a></p>

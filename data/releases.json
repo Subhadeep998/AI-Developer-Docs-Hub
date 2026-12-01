@@ -1,6 +1,12 @@
 {
  "anthropics/anthropic-sdk-python": [
   {
+   "tag": "v2.15.0",
+   "date": "2026-11-30",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+   "pre": false
+  },
+  {
    "tag": "v2.14.0",
    "date": "2026-11-24",
    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0",
@@ -11,35 +17,35 @@
    "date": "2026-11-23",
    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
    "pre": false
-  },
-  {
-   "tag": "v2.12.0",
-   "date": "2026-11-20",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.12.0",
-   "pre": false
   }
  ],
  "anthropics/anthropic-sdk-typescript": [
   {
-   "tag": "sdk-v1.14.0",
-   "date": "2026-11-24",
-   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.14.0",
+   "tag": "vertex-sdk-v1.1.4",
+   "date": "2026-11-30",
+   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4",
    "pre": false
   },
   {
-   "tag": "sdk-v1.13.0",
-   "date": "2026-11-23",
-   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.13.0",
+   "tag": "sdk-v1.15.0",
+   "date": "2026-11-30",
+   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.15.0",
    "pre": false
   },
   {
-   "tag": "sdk-v1.12.0",
-   "date": "2026-11-20",
-   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.12.0",
+   "tag": "bedrock-sdk-v1.1.4",
+   "date": "2026-11-30",
+   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.4",
    "pre": false
   }
  ],
  "anthropics/claude-code": [
+  {
+   "tag": "v2.1.333",
+   "date": "2026-11-30",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+   "pre": false
+  },
   {
    "tag": "v2.1.332",
    "date": "2026-11-25",
@@ -50,12 +56,6 @@
    "tag": "v2.1.331",
    "date": "2026-11-23",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-   "pre": false
-  },
-  {
-   "tag": "v2.1.330",
-   "date": "2026-11-20",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
    "pre": false
   }
  ],
@@ -281,6 +281,12 @@
  ],
  "tensorflow/tensorflow": [
   {
+   "tag": "v2.22.0",
+   "date": "2026-11-30",
+   "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0",
+   "pre": false
+  },
+  {
    "tag": "v2.22.0-rc1",
    "date": "2026-11-17",
    "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1",
@@ -291,12 +297,6 @@
    "date": "2026-09-24",
    "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc0",
    "pre": true
-  },
-  {
-   "tag": "v2.21.0",
-   "date": "2026-03-06",
-   "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.21.0",
-   "pre": false
   }
  ],
  "microsoft/semantic-kernel": [
@@ -361,6 +361,12 @@
  ],
  "openai/openai-python": [
   {
+   "tag": "v3.61.0",
+   "date": "2026-11-30",
+   "url": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
+   "pre": false
+  },
+  {
    "tag": "v3.60.0",
    "date": "2026-11-26",
    "url": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
@@ -371,15 +377,15 @@
    "date": "2026-11-24",
    "url": "https://github.com/openai/openai-python/releases/tag/v3.59.0",
    "pre": false
-  },
-  {
-   "tag": "v3.58.0",
-   "date": "2026-11-23",
-   "url": "https://github.com/openai/openai-python/releases/tag/v3.58.0",
-   "pre": false
   }
  ],
  "openai/openai-agents-python": [
+  {
+   "tag": "v0.26.1",
+   "date": "2026-11-30",
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1",
+   "pre": false
+  },
   {
    "tag": "v0.26.0",
    "date": "2026-11-24",
@@ -390,12 +396,6 @@
    "tag": "v1.0.0-alpha.2",
    "date": "2026-11-23",
    "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2",
-   "pre": true
-  },
-  {
-   "tag": "v1.0.0-alpha.1",
-   "date": "2026-11-20",
-   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1",
    "pre": true
   }
  ],
