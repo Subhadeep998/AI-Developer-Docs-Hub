@@ -8,9 +8,9 @@
 
 | Project | Latest | Released | Earlier |
 |:--|:--|:--|:--|
-| [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.16.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0) | 2026-12-01 | [v2.15.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0) · [v2.14.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0) |
-| [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**sdk-v1.16.0**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0) | 2026-12-01 | [bedrock-sdk-v1.2.0](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.0) · [vertex-sdk-v1.1.4](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4) |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.335**](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) | 2026-12-03 | [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) · [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) |
+| [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.17.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0) | 2026-12-03 | [v2.16.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0) · [v2.15.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0) |
+| [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**vertex-sdk-v1.1.5**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.5) | 2026-12-03 | [sdk-v1.17.0](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0) · [bedrock-sdk-v1.2.1](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.1) |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.336**](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) | 2026-12-03 | [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) · [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) |
 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.189**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.189) | 2026-11-25 | [v0.2.188](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.188) · [v0.2.187](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.187) |
 | [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | [**v2.3.0**](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) | 2026-10-02 | [v2.2.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.2.0) · [v1.30.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.0) |
 | [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | [**v2.4.0**](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.4.0) | 2026-10-23 | [1.32.2](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/1.32.2) · [@modelcontextprotocol/server@2.4.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server%402.4.0) |
@@ -34,7 +34,7 @@
 | Project | Latest | Released | Earlier |
 |:--|:--|:--|:--|
 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | [**v3.7.0**](https://github.com/googleapis/python-genai/releases/tag/v3.7.0) | 2026-12-02 | [v3.6.1](https://github.com/googleapis/python-genai/releases/tag/v3.6.1) · [v3.6.0](https://github.com/googleapis/python-genai/releases/tag/v3.6.0) |
-| [google/adk-python](https://github.com/google/adk-python) | [**v2.15.1**](https://github.com/google/adk-python/releases/tag/v2.15.1) | 2026-11-25 | [v2.15.0](https://github.com/google/adk-python/releases/tag/v2.15.0) · [v2.14.1](https://github.com/google/adk-python/releases/tag/v2.14.1) |
+| [google/adk-python](https://github.com/google/adk-python) | [**v2.16.0**](https://github.com/google/adk-python/releases/tag/v2.16.0) | 2026-12-03 | [v2.15.1](https://github.com/google/adk-python/releases/tag/v2.15.1) · [v2.15.0](https://github.com/google/adk-python/releases/tag/v2.15.0) |
 | [jax-ml/jax](https://github.com/jax-ml/jax) | [**jax-v0.12.1**](https://github.com/jax-ml/jax/releases/tag/jax-v0.12.1) | 2026-11-18 | [jax-v0.12.0.1](https://github.com/jax-ml/jax/releases/tag/jax-v0.12.0.1) · [jax-v0.12.0](https://github.com/jax-ml/jax/releases/tag/jax-v0.12.0) |
 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | [**v2.22.0**](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) | 2026-11-30 | [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) · [v2.22.0-rc0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc0) |
 
@@ -54,7 +54,7 @@
 
 | Project | Latest | Released | Earlier |
 |:--|:--|:--|:--|
-| [openai/openai-python](https://github.com/openai/openai-python) | [**v3.62.2**](https://github.com/openai/openai-python/releases/tag/v3.62.2) | 2026-12-02 | [v3.62.1](https://github.com/openai/openai-python/releases/tag/v3.62.1) · [v3.62.0](https://github.com/openai/openai-python/releases/tag/v3.62.0) |
+| [openai/openai-python](https://github.com/openai/openai-python) | [**v3.63.0**](https://github.com/openai/openai-python/releases/tag/v3.63.0) | 2026-12-03 | [v3.62.2](https://github.com/openai/openai-python/releases/tag/v3.62.2) · [v3.62.1](https://github.com/openai/openai-python/releases/tag/v3.62.1) |
 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.3**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3) 🧪 | 2026-12-02 | [v0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) · [v0.26.1](https://github.com/openai/openai-agents-python/releases/tag/v0.26.1) |
 
 <sub>Auto-updated 2026-12-03 from the GitHub API · 🧪 = pre-release</sub>
@@ -74,7 +74,7 @@
 |:--|:--|:--|:--|
 | [huggingface/transformers](https://github.com/huggingface/transformers) | [**v5.25.1**](https://github.com/huggingface/transformers/releases/tag/v5.25.1) | 2026-12-02 | [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) · [v5.24.1](https://github.com/huggingface/transformers/releases/tag/v5.24.1) |
 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.2.25**](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) | 2026-12-01 | [cli==0.4.45](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45) · [cli==0.4.44](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44) |
-| [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.20-rc1**](https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1) 🧪 | 2026-11-28 | [v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19) · [v0.40.18](https://github.com/ollama/ollama/releases/tag/v0.40.18) |
+| [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.20-rc3**](https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3) 🧪 | 2026-11-28 | [v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19) · [v0.40.18](https://github.com/ollama/ollama/releases/tag/v0.40.18) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [**v0.34.0**](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) | 2026-11-16 | [v0.33.0rc3](https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3) · [v0.32.0](https://github.com/vllm-project/vllm/releases/tag/v0.32.0) |
 
 <sub>Auto-updated 2026-12-03 from the GitHub API · 🧪 = pre-release</sub>
