@@ -41,6 +41,12 @@
  ],
  "anthropics/claude-code": [
   {
+   "tag": "v2.1.335",
+   "date": "2026-12-03",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+   "pre": false
+  },
+  {
    "tag": "v2.1.334",
    "date": "2026-12-01",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
@@ -50,12 +56,6 @@
    "tag": "v2.1.333",
    "date": "2026-11-30",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-   "pre": false
-  },
-  {
-   "tag": "v2.1.332",
-   "date": "2026-11-25",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
    "pre": false
   }
  ],
@@ -221,6 +221,12 @@
  ],
  "googleapis/python-genai": [
   {
+   "tag": "v3.7.0",
+   "date": "2026-12-02",
+   "url": "https://github.com/googleapis/python-genai/releases/tag/v3.7.0",
+   "pre": false
+  },
+  {
    "tag": "v3.6.1",
    "date": "2026-11-18",
    "url": "https://github.com/googleapis/python-genai/releases/tag/v3.6.1",
@@ -230,12 +236,6 @@
    "tag": "v3.6.0",
    "date": "2026-11-18",
    "url": "https://github.com/googleapis/python-genai/releases/tag/v3.6.0",
-   "pre": false
-  },
-  {
-   "tag": "v3.5.0",
-   "date": "2026-11-18",
-   "url": "https://github.com/googleapis/python-genai/releases/tag/v3.5.0",
    "pre": false
   }
  ],
@@ -441,6 +441,12 @@
  ],
  "huggingface/transformers": [
   {
+   "tag": "v5.25.1",
+   "date": "2026-12-02",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+   "pre": false
+  },
+  {
    "tag": "v5.25.0",
    "date": "2026-12-01",
    "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
@@ -450,12 +456,6 @@
    "tag": "v5.24.1",
    "date": "2026-11-24",
    "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.1",
-   "pre": false
-  },
-  {
-   "tag": "v5.24.0",
-   "date": "2026-11-21",
-   "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
    "pre": false
   }
  ],
