@@ -29,7 +29,7 @@
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
 | 2026-12-04 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.4**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4) | OpenAI |
-| 2026-12-04 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.21-rc0**](https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0) | Open-source ecosystem |
+| 2026-12-04 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.21**](https://github.com/ollama/ollama/releases/tag/v0.40.21) | Open-source ecosystem |
 | 2026-12-04 | [huggingface/transformers](https://github.com/huggingface/transformers) | [**v5.26.0**](https://github.com/huggingface/transformers/releases/tag/v5.26.0) | Open-source ecosystem |
 | 2026-12-03 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.63.0**](https://github.com/openai/openai-python/releases/tag/v3.63.0) | OpenAI |
 | 2026-12-03 | [google/adk-python](https://github.com/google/adk-python) | [**v2.16.0**](https://github.com/google/adk-python/releases/tag/v2.16.0) | Google |

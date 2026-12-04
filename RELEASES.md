@@ -74,7 +74,7 @@
 |:--|:--|:--|:--|
 | [huggingface/transformers](https://github.com/huggingface/transformers) | [**v5.26.0**](https://github.com/huggingface/transformers/releases/tag/v5.26.0) | 2026-12-04 | [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) · [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) |
 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.2.25**](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) | 2026-12-01 | [cli==0.4.45](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45) · [cli==0.4.44](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44) |
-| [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.21-rc0**](https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0) 🧪 | 2026-12-04 | [v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20) · [v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19) |
+| [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.21**](https://github.com/ollama/ollama/releases/tag/v0.40.21) | 2026-12-04 | [v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20) · [v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [**v0.34.0**](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) | 2026-11-16 | [v0.33.0rc3](https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3) · [v0.32.0](https://github.com/vllm-project/vllm/releases/tag/v0.32.0) |
 
 <sub>Auto-updated 2026-12-04 from the GitHub API · 🧪 = pre-release</sub>
