@@ -54,7 +54,7 @@
 
 | Project | Latest | Released | Earlier |
 |:--|:--|:--|:--|
-| [openai/openai-python](https://github.com/openai/openai-python) | [**v3.64.0**](https://github.com/openai/openai-python/releases/tag/v3.64.0) | 2026-12-05 | [v3.63.0](https://github.com/openai/openai-python/releases/tag/v3.63.0) · [v3.62.2](https://github.com/openai/openai-python/releases/tag/v3.62.2) |
+| [openai/openai-python](https://github.com/openai/openai-python) | [**v3.65.0**](https://github.com/openai/openai-python/releases/tag/v3.65.0) | 2026-12-05 | [v3.64.0](https://github.com/openai/openai-python/releases/tag/v3.64.0) · [v3.63.0](https://github.com/openai/openai-python/releases/tag/v3.63.0) |
 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.4**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4) 🧪 | 2026-12-04 | [v1.0.0-alpha.3](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3) · [v0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) |
 
 <sub>Auto-updated 2026-12-05 from the GitHub API · 🧪 = pre-release</sub>
