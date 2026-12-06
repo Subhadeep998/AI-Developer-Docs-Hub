@@ -29,8 +29,8 @@
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
 | 2026-12-05 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.65.0**](https://github.com/openai/openai-python/releases/tag/v3.65.0) | OpenAI |
+| 2026-12-05 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.22-rc0**](https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0) | Open-source ecosystem |
 | 2026-12-04 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.4**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4) | OpenAI |
-| 2026-12-04 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.21**](https://github.com/ollama/ollama/releases/tag/v0.40.21) | Open-source ecosystem |
 | 2026-12-04 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | [**dotnet-1.83.0**](https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.83.0) | Microsoft |
 | 2026-12-04 | [huggingface/transformers](https://github.com/huggingface/transformers) | [**v5.26.0**](https://github.com/huggingface/transformers/releases/tag/v5.26.0) | Open-source ecosystem |
 | 2026-12-04 | [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | [**v1.16.1**](https://github.com/facebookresearch/faiss/releases/tag/v1.16.1) | Meta |
