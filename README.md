@@ -28,6 +28,7 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
+| 2026-12-08 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [**v0.35.0**](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) | Open-source ecosystem |
 | 2026-12-08 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | [**v3.8.0**](https://github.com/googleapis/python-genai/releases/tag/v3.8.0) | Google |
 | 2026-12-07 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.66.0**](https://github.com/openai/openai-python/releases/tag/v3.66.0) | OpenAI |
 | 2026-12-07 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.5**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5) | OpenAI |
@@ -35,7 +36,6 @@
 | 2026-12-07 | [huggingface/transformers](https://github.com/huggingface/transformers) | [**v5.27.0**](https://github.com/huggingface/transformers/releases/tag/v5.27.0) | Open-source ecosystem |
 | 2026-12-07 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.339**](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) | Anthropic |
 | 2026-12-07 | [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**sdk-v1.18.0**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0) | Anthropic |
-| 2026-12-07 | [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.18.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0) | Anthropic |
 <!-- highlights:end -->
 
 <p align="right"><a href="RELEASES.md"><b>All releases →</b></a></p>
