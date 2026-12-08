@@ -1,6 +1,12 @@
 {
  "anthropics/anthropic-sdk-python": [
   {
+   "tag": "v2.18.0",
+   "date": "2026-12-07",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+   "pre": false
+  },
+  {
    "tag": "v2.17.0",
    "date": "2026-12-03",
    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
@@ -11,35 +17,35 @@
    "date": "2026-12-01",
    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
    "pre": false
-  },
-  {
-   "tag": "v2.15.0",
-   "date": "2026-11-30",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
-   "pre": false
   }
  ],
  "anthropics/anthropic-sdk-typescript": [
+  {
+   "tag": "sdk-v1.18.0",
+   "date": "2026-12-07",
+   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0",
+   "pre": false
+  },
+  {
+   "tag": "google-cloud-sdk-v1.1.5",
+   "date": "2026-12-07",
+   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5",
+   "pre": false
+  },
   {
    "tag": "vertex-sdk-v1.1.5",
    "date": "2026-12-03",
    "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.5",
    "pre": false
-  },
-  {
-   "tag": "sdk-v1.17.0",
-   "date": "2026-12-03",
-   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0",
-   "pre": false
-  },
-  {
-   "tag": "bedrock-sdk-v1.2.1",
-   "date": "2026-12-03",
-   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.1",
-   "pre": false
   }
  ],
  "anthropics/claude-code": [
+  {
+   "tag": "v2.1.339",
+   "date": "2026-12-07",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+   "pre": false
+  },
   {
    "tag": "v2.1.337",
    "date": "2026-12-04",
@@ -50,12 +56,6 @@
    "tag": "v2.1.336",
    "date": "2026-12-03",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-   "pre": false
-  },
-  {
-   "tag": "v2.1.335",
-   "date": "2026-12-03",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
    "pre": false
   }
  ],
@@ -221,6 +221,12 @@
  ],
  "googleapis/python-genai": [
   {
+   "tag": "v3.8.0",
+   "date": "2026-12-08",
+   "url": "https://github.com/googleapis/python-genai/releases/tag/v3.8.0",
+   "pre": false
+  },
+  {
    "tag": "v3.7.0",
    "date": "2026-12-02",
    "url": "https://github.com/googleapis/python-genai/releases/tag/v3.7.0",
@@ -230,12 +236,6 @@
    "tag": "v3.6.1",
    "date": "2026-11-18",
    "url": "https://github.com/googleapis/python-genai/releases/tag/v3.6.1",
-   "pre": false
-  },
-  {
-   "tag": "v3.6.0",
-   "date": "2026-11-18",
-   "url": "https://github.com/googleapis/python-genai/releases/tag/v3.6.0",
    "pre": false
   }
  ],
@@ -361,6 +361,12 @@
  ],
  "openai/openai-python": [
   {
+   "tag": "v3.66.0",
+   "date": "2026-12-07",
+   "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+   "pre": false
+  },
+  {
    "tag": "v3.65.0",
    "date": "2026-12-05",
    "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
@@ -371,15 +377,15 @@
    "date": "2026-12-05",
    "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
    "pre": false
-  },
-  {
-   "tag": "v3.63.0",
-   "date": "2026-12-03",
-   "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
-   "pre": false
   }
  ],
  "openai/openai-agents-python": [
+  {
+   "tag": "v1.0.0-alpha.5",
+   "date": "2026-12-07",
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+   "pre": true
+  },
   {
    "tag": "v1.0.0-alpha.4",
    "date": "2026-12-04",
@@ -391,12 +397,6 @@
    "date": "2026-12-02",
    "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
    "pre": true
-  },
-  {
-   "tag": "v0.26.2",
-   "date": "2026-12-01",
-   "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
-   "pre": false
   }
  ],
  "NVIDIA/NeMo": [
@@ -441,6 +441,12 @@
  ],
  "huggingface/transformers": [
   {
+   "tag": "v5.27.0",
+   "date": "2026-12-07",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+   "pre": false
+  },
+  {
    "tag": "v5.26.0",
    "date": "2026-12-04",
    "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
@@ -451,15 +457,15 @@
    "date": "2026-12-02",
    "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
    "pre": false
-  },
-  {
-   "tag": "v5.25.0",
-   "date": "2026-12-01",
-   "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
-   "pre": false
   }
  ],
  "langchain-ai/langgraph": [
+  {
+   "tag": "cli==0.5.0",
+   "date": "2026-12-07",
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0",
+   "pre": false
+  },
   {
    "tag": "1.2.25",
    "date": "2026-12-01",
@@ -470,12 +476,6 @@
    "tag": "cli==0.4.45",
    "date": "2026-12-01",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45",
-   "pre": false
-  },
-  {
-   "tag": "cli==0.4.44",
-   "date": "2026-11-25",
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44",
    "pre": false
   }
  ],
