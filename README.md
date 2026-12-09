@@ -28,14 +28,14 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
+| 2026-12-09 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.6**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) | OpenAI |
 | 2026-12-08 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [**v0.35.0**](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) | Open-source ecosystem |
+| 2026-12-08 | [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | [**v2.5.0**](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0) | Anthropic |
+| 2026-12-08 | [microsoft/vscode](https://github.com/microsoft/vscode) | [**1.149.1**](https://github.com/microsoft/vscode/releases/tag/1.149.1) | Microsoft |
+| 2026-12-08 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | [**python-1.48.0**](https://github.com/microsoft/semantic-kernel/releases/tag/python-1.48.0) | Microsoft |
+| 2026-12-08 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.0**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0) | Open-source ecosystem |
 | 2026-12-08 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | [**v3.8.0**](https://github.com/googleapis/python-genai/releases/tag/v3.8.0) | Google |
-| 2026-12-07 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.66.0**](https://github.com/openai/openai-python/releases/tag/v3.66.0) | OpenAI |
-| 2026-12-07 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.5**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5) | OpenAI |
-| 2026-12-07 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**cli==0.5.0**](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0) | Open-source ecosystem |
-| 2026-12-07 | [huggingface/transformers](https://github.com/huggingface/transformers) | [**v5.27.0**](https://github.com/huggingface/transformers/releases/tag/v5.27.0) | Open-source ecosystem |
-| 2026-12-07 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.339**](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) | Anthropic |
-| 2026-12-07 | [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**sdk-v1.18.0**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0) | Anthropic |
+| 2026-12-08 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.340**](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) | Anthropic |
 <!-- highlights:end -->
 
 <p align="right"><a href="RELEASES.md"><b>All releases →</b></a></p>
