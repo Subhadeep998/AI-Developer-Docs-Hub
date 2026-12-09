@@ -46,7 +46,7 @@
 |:--|:--|:--|:--|
 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | [**python-1.48.0**](https://github.com/microsoft/semantic-kernel/releases/tag/python-1.48.0) | 2026-12-08 | [dotnet-1.83.0](https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.83.0) · [dotnet-1.82.0](https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.82.0) |
 | [microsoft/autogen](https://github.com/microsoft/autogen) | [**python-v0.7.5**](https://github.com/microsoft/autogen/releases/tag/python-v0.7.5) | 2025-09-30 | [python-v0.7.4](https://github.com/microsoft/autogen/releases/tag/python-v0.7.4) · [python-v0.7.3](https://github.com/microsoft/autogen/releases/tag/python-v0.7.3) |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | [**1.149.1**](https://github.com/microsoft/vscode/releases/tag/1.149.1) | 2026-12-08 | [1.149.0](https://github.com/microsoft/vscode/releases/tag/1.149.0) · [1.148.0](https://github.com/microsoft/vscode/releases/tag/1.148.0) |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | [**1.150.0**](https://github.com/microsoft/vscode/releases/tag/1.150.0) | 2026-12-09 | [1.149.1](https://github.com/microsoft/vscode/releases/tag/1.149.1) · [1.149.0](https://github.com/microsoft/vscode/releases/tag/1.149.0) |
 
 <sub>Auto-updated 2026-12-09 from the GitHub API · 🧪 = pre-release</sub>
 
@@ -64,7 +64,7 @@
 | Project | Latest | Released | Earlier |
 |:--|:--|:--|:--|
 | [NVIDIA/NeMo](https://github.com/NVIDIA/NeMo) | [**v3.0.0**](https://github.com/NVIDIA-NeMo/Speech/releases/tag/v3.0.0) | 2026-08-07 | [v2.7.3](https://github.com/NVIDIA-NeMo/Speech/releases/tag/v2.7.3) · [v2.7.2](https://github.com/NVIDIA-NeMo/Speech/releases/tag/v2.7.2) |
-| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [**v1.4.0rc5**](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc5) 🧪 | 2026-12-02 | [v1.3.0](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0) · [v1.4.0rc4](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc4) |
+| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [**v1.4.0rc6**](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6) 🧪 | 2026-12-09 | [v1.4.0rc5](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc5) · [v1.3.0](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0) |
 
 <sub>Auto-updated 2026-12-09 from the GitHub API · 🧪 = pre-release</sub>
 
