@@ -28,14 +28,14 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
+| 2026-12-10 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.1**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.1) | Open-source ecosystem |
 | 2026-12-09 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.6**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) | OpenAI |
 | 2026-12-09 | [microsoft/vscode](https://github.com/microsoft/vscode) | [**1.150.0**](https://github.com/microsoft/vscode/releases/tag/1.150.0) | Microsoft |
-| 2026-12-09 | [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [**v1.4.0rc6**](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6) | NVIDIA |
-| 2026-12-08 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [**v0.35.0**](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) | Open-source ecosystem |
-| 2026-12-08 | [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | [**v2.5.0**](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0) | Anthropic |
-| 2026-12-08 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | [**python-1.48.0**](https://github.com/microsoft/semantic-kernel/releases/tag/python-1.48.0) | Microsoft |
-| 2026-12-08 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.0**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0) | Open-source ecosystem |
-| 2026-12-08 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | [**v3.8.0**](https://github.com/googleapis/python-genai/releases/tag/v3.8.0) | Google |
+| 2026-12-09 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | [**v3.9.0**](https://github.com/googleapis/python-genai/releases/tag/v3.9.0) | Google |
+| 2026-12-09 | [google/adk-python](https://github.com/google/adk-python) | [**v2.16.1**](https://github.com/google/adk-python/releases/tag/v2.16.1) | Google |
+| 2026-12-09 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.341**](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) | Anthropic |
+| 2026-12-09 | [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**vertex-sdk-v1.2.0**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.0) | Anthropic |
+| 2026-12-09 | [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.19.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0) | Anthropic |
 <!-- highlights:end -->
 
 <p align="right"><a href="RELEASES.md"><b>All releases →</b></a></p>
