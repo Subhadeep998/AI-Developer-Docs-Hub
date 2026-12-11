@@ -41,6 +41,12 @@
  ],
  "anthropics/claude-code": [
   {
+   "tag": "v2.1.346",
+   "date": "2026-12-11",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+   "pre": false
+  },
+  {
    "tag": "v2.1.345",
    "date": "2026-12-10",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
@@ -50,12 +56,6 @@
    "tag": "v2.1.341",
    "date": "2026-12-09",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
-   "pre": false
-  },
-  {
-   "tag": "v2.1.340",
-   "date": "2026-12-08",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
    "pre": false
   }
  ],
@@ -361,6 +361,12 @@
  ],
  "openai/openai-python": [
   {
+   "tag": "v3.67.0",
+   "date": "2026-12-11",
+   "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
+   "pre": false
+  },
+  {
    "tag": "v3.66.0",
    "date": "2026-12-07",
    "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
@@ -370,12 +376,6 @@
    "tag": "v3.65.0",
    "date": "2026-12-05",
    "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
-   "pre": false
-  },
-  {
-   "tag": "v3.64.0",
-   "date": "2026-12-05",
-   "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
    "pre": false
   }
  ],
@@ -441,6 +441,12 @@
  ],
  "huggingface/transformers": [
   {
+   "tag": "v5.27.1",
+   "date": "2026-12-11",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+   "pre": false
+  },
+  {
    "tag": "v5.27.0",
    "date": "2026-12-07",
    "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
@@ -450,12 +456,6 @@
    "tag": "v5.26.0",
    "date": "2026-12-04",
    "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
-   "pre": false
-  },
-  {
-   "tag": "v5.25.1",
-   "date": "2026-12-02",
-   "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
    "pre": false
   }
  ],
@@ -484,7 +484,7 @@
    "tag": "v0.40.22",
    "date": "2026-12-05",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-   "pre": true
+   "pre": false
   },
   {
    "tag": "v0.40.21",
