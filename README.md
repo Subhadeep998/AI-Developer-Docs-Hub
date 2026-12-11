@@ -28,14 +28,14 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
-| 2026-12-10 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.2**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.2) | Open-source ecosystem |
-| 2026-12-10 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.191**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.191) | Anthropic |
+| 2026-12-11 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**cli==0.5.1**](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1) | Open-source ecosystem |
+| 2026-12-11 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.192**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.192) | Anthropic |
+| 2026-12-10 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.345**](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) | Anthropic |
 | 2026-12-10 | [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**sdk-v1.20.0**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0) | Anthropic |
 | 2026-12-10 | [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.20.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0) | Anthropic |
 | 2026-12-09 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.6**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) | OpenAI |
 | 2026-12-09 | [microsoft/vscode](https://github.com/microsoft/vscode) | [**1.150.0**](https://github.com/microsoft/vscode/releases/tag/1.150.0) | Microsoft |
 | 2026-12-09 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | [**v3.9.0**](https://github.com/googleapis/python-genai/releases/tag/v3.9.0) | Google |
-| 2026-12-09 | [google/adk-python](https://github.com/google/adk-python) | [**v2.16.1**](https://github.com/google/adk-python/releases/tag/v2.16.1) | Google |
 <!-- highlights:end -->
 
 <p align="right"><a href="RELEASES.md"><b>All releases →</b></a></p>
