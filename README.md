@@ -28,8 +28,8 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
-| 2026-12-11 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.67.0**](https://github.com/openai/openai-python/releases/tag/v3.67.0) | OpenAI |
-| 2026-12-11 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**cli==0.5.1**](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1) | Open-source ecosystem |
+| 2026-12-12 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.68.0**](https://github.com/openai/openai-python/releases/tag/v3.68.0) | OpenAI |
+| 2026-12-12 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.3**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.3) | Open-source ecosystem |
 | 2026-12-11 | [huggingface/transformers](https://github.com/huggingface/transformers) | [**v5.27.1**](https://github.com/huggingface/transformers/releases/tag/v5.27.1) | Open-source ecosystem |
 | 2026-12-11 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.346**](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) | Anthropic |
 | 2026-12-11 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.192**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.192) | Anthropic |
