@@ -54,8 +54,8 @@
 
 | Project | Latest | Released | Earlier |
 |:--|:--|:--|:--|
-| [openai/openai-python](https://github.com/openai/openai-python) | [**v3.68.0**](https://github.com/openai/openai-python/releases/tag/v3.68.0) | 2026-12-12 | [v3.67.0](https://github.com/openai/openai-python/releases/tag/v3.67.0) · [v3.66.0](https://github.com/openai/openai-python/releases/tag/v3.66.0) |
-| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.6**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) 🧪 | 2026-12-09 | [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) · [v1.0.0-alpha.5](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5) |
+| [openai/openai-python](https://github.com/openai/openai-python) | [**v3.69.0**](https://github.com/openai/openai-python/releases/tag/v3.69.0) | 2026-12-14 | [v3.68.0](https://github.com/openai/openai-python/releases/tag/v3.68.0) · [v3.67.0](https://github.com/openai/openai-python/releases/tag/v3.67.0) |
+| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.7**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) 🧪 | 2026-12-14 | [v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) · [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) |
 
 <sub>Auto-updated 2026-12-14 from the GitHub API · 🧪 = pre-release</sub>
 

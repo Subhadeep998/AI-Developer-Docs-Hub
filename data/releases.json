@@ -361,6 +361,12 @@
  ],
  "openai/openai-python": [
   {
+   "tag": "v3.69.0",
+   "date": "2026-12-14",
+   "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
+   "pre": false
+  },
+  {
    "tag": "v3.68.0",
    "date": "2026-12-12",
    "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
@@ -371,15 +377,15 @@
    "date": "2026-12-11",
    "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
    "pre": false
-  },
-  {
-   "tag": "v3.66.0",
-   "date": "2026-12-07",
-   "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
-   "pre": false
   }
  ],
  "openai/openai-agents-python": [
+  {
+   "tag": "v1.0.0-alpha.7",
+   "date": "2026-12-14",
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7",
+   "pre": true
+  },
   {
    "tag": "v1.0.0-alpha.6",
    "date": "2026-12-09",
@@ -391,12 +397,6 @@
    "date": "2026-12-09",
    "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
    "pre": false
-  },
-  {
-   "tag": "v1.0.0-alpha.5",
-   "date": "2026-12-07",
-   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
-   "pre": true
   }
  ],
  "NVIDIA/NeMo": [
