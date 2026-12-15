@@ -28,14 +28,14 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
-| 2026-12-14 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.69.0**](https://github.com/openai/openai-python/releases/tag/v3.69.0) | OpenAI |
+| 2026-12-15 | [microsoft/vscode](https://github.com/microsoft/vscode) | [**1.151.0**](https://github.com/microsoft/vscode/releases/tag/1.151.0) | Microsoft |
+| 2026-12-15 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.194**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194) | Anthropic |
+| 2026-12-15 | [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [**v1.4.0rc7**](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7) | NVIDIA |
+| 2026-12-14 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.69.1**](https://github.com/openai/openai-python/releases/tag/v3.69.1) | OpenAI |
 | 2026-12-14 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.7**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) | OpenAI |
-| 2026-12-12 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.3**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.3) | Open-source ecosystem |
-| 2026-12-11 | [huggingface/transformers](https://github.com/huggingface/transformers) | [**v5.27.1**](https://github.com/huggingface/transformers/releases/tag/v5.27.1) | Open-source ecosystem |
-| 2026-12-11 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.346**](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) | Anthropic |
-| 2026-12-11 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.192**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.192) | Anthropic |
-| 2026-12-10 | [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**sdk-v1.20.0**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0) | Anthropic |
-| 2026-12-10 | [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.20.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0) | Anthropic |
+| 2026-12-14 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.23-rc0**](https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0) | Open-source ecosystem |
+| 2026-12-14 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**checkpointconformance==0.0.3**](https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3) | Open-source ecosystem |
+| 2026-12-14 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.347**](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) | Anthropic |
 <!-- highlights:end -->
 
 <p align="right"><a href="RELEASES.md"><b>All releases →</b></a></p>
