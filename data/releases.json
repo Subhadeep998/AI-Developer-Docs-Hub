@@ -41,6 +41,12 @@
  ],
  "anthropics/claude-code": [
   {
+   "tag": "v2.1.348",
+   "date": "2026-12-15",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+   "pre": false
+  },
+  {
    "tag": "v2.1.347",
    "date": "2026-12-14",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
@@ -50,12 +56,6 @@
    "tag": "v2.1.346",
    "date": "2026-12-11",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-   "pre": false
-  },
-  {
-   "tag": "v2.1.345",
-   "date": "2026-12-10",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
    "pre": false
   }
  ],
@@ -221,6 +221,12 @@
  ],
  "googleapis/python-genai": [
   {
+   "tag": "v3.10.0",
+   "date": "2026-12-15",
+   "url": "https://github.com/googleapis/python-genai/releases/tag/v3.10.0",
+   "pre": false
+  },
+  {
    "tag": "v3.9.0",
    "date": "2026-12-09",
    "url": "https://github.com/googleapis/python-genai/releases/tag/v3.9.0",
@@ -230,12 +236,6 @@
    "tag": "v3.8.0",
    "date": "2026-12-08",
    "url": "https://github.com/googleapis/python-genai/releases/tag/v3.8.0",
-   "pre": false
-  },
-  {
-   "tag": "v3.7.0",
-   "date": "2026-12-02",
-   "url": "https://github.com/googleapis/python-genai/releases/tag/v3.7.0",
    "pre": false
   }
  ],
@@ -461,6 +461,12 @@
  ],
  "langchain-ai/langgraph": [
   {
+   "tag": "cli==0.5.2",
+   "date": "2026-12-15",
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2",
+   "pre": false
+  },
+  {
    "tag": "checkpointconformance==0.0.3",
    "date": "2026-12-14",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3",
@@ -470,12 +476,6 @@
    "tag": "checkpoint==4.4.0",
    "date": "2026-12-14",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
-   "pre": false
-  },
-  {
-   "tag": "1.3.3",
-   "date": "2026-12-12",
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
    "pre": false
   }
  ],
