@@ -361,21 +361,21 @@
  ],
  "openai/openai-python": [
   {
+   "tag": "v3.71.0",
+   "date": "2026-12-16",
+   "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
+   "pre": false
+  },
+  {
+   "tag": "v3.70.0",
+   "date": "2026-12-16",
+   "url": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
+   "pre": false
+  },
+  {
    "tag": "v3.69.1",
    "date": "2026-12-14",
    "url": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
-   "pre": false
-  },
-  {
-   "tag": "v3.69.0",
-   "date": "2026-12-14",
-   "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
-   "pre": false
-  },
-  {
-   "tag": "v3.68.0",
-   "date": "2026-12-12",
-   "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
    "pre": false
   }
  ],
@@ -481,9 +481,9 @@
  ],
  "ollama/ollama": [
   {
-   "tag": "v0.40.23-rc0",
+   "tag": "v0.40.23-rc2",
    "date": "2026-12-14",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
    "pre": true
   },
   {
