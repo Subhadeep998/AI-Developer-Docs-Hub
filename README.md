@@ -28,14 +28,14 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
-| 2026-12-16 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.71.0**](https://github.com/openai/openai-python/releases/tag/v3.71.0) | OpenAI |
-| 2026-12-15 | [microsoft/vscode](https://github.com/microsoft/vscode) | [**1.151.0**](https://github.com/microsoft/vscode/releases/tag/1.151.0) | Microsoft |
-| 2026-12-15 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**cli==0.5.2**](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2) | Open-source ecosystem |
-| 2026-12-15 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | [**v3.10.0**](https://github.com/googleapis/python-genai/releases/tag/v3.10.0) | Google |
-| 2026-12-15 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.348**](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) | Anthropic |
-| 2026-12-15 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.194**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194) | Anthropic |
-| 2026-12-15 | [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [**v1.4.0rc7**](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7) | NVIDIA |
-| 2026-12-14 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.7**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) | OpenAI |
+| 2026-12-17 | [google/adk-python](https://github.com/google/adk-python) | [**v2.17.0**](https://github.com/google/adk-python/releases/tag/v2.17.0) | Google |
+| 2026-12-16 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.72.0**](https://github.com/openai/openai-python/releases/tag/v3.72.0) | OpenAI |
+| 2026-12-16 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.4**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) | Open-source ecosystem |
+| 2026-12-16 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | [**v3.11.1**](https://github.com/googleapis/python-genai/releases/tag/v3.11.1) | Google |
+| 2026-12-16 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.351**](https://github.com/anthropics/claude-code/releases/tag/v2.1.351) | Anthropic |
+| 2026-12-16 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.198**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.198) | Anthropic |
+| 2026-12-16 | [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**vertex-sdk-v1.2.2**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2) | Anthropic |
+| 2026-12-16 | [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.22.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0) | Anthropic |
 <!-- highlights:end -->
 
 <p align="right"><a href="RELEASES.md"><b>All releases →</b></a></p>
