@@ -28,14 +28,14 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
-| 2026-12-17 | [google/adk-python](https://github.com/google/adk-python) | [**v2.17.0**](https://github.com/google/adk-python/releases/tag/v2.17.0) | Google |
+| 2026-12-17 | [pytorch/pytorch](https://github.com/pytorch/pytorch) | [**v2.16.0**](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) | Meta |
+| 2026-12-17 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.24-rc1**](https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1) | Open-source ecosystem |
+| 2026-12-17 | [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | [**v2.6.0**](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0) | Anthropic |
+| 2026-12-17 | [google/adk-python](https://github.com/google/adk-python) | [**v2.17.1**](https://github.com/google/adk-python/releases/tag/v2.17.1) | Google |
+| 2026-12-17 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.352**](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) | Anthropic |
+| 2026-12-17 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.199**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199) | Anthropic |
+| 2026-12-17 | [NVIDIA/NeMo](https://github.com/NVIDIA/NeMo) | [**v3.1.0**](https://github.com/NVIDIA-NeMo/Speech/releases/tag/v3.1.0) | NVIDIA |
 | 2026-12-16 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.72.0**](https://github.com/openai/openai-python/releases/tag/v3.72.0) | OpenAI |
-| 2026-12-16 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.4**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) | Open-source ecosystem |
-| 2026-12-16 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | [**v3.11.1**](https://github.com/googleapis/python-genai/releases/tag/v3.11.1) | Google |
-| 2026-12-16 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.351**](https://github.com/anthropics/claude-code/releases/tag/v2.1.351) | Anthropic |
-| 2026-12-16 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.198**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.198) | Anthropic |
-| 2026-12-16 | [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**vertex-sdk-v1.2.2**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2) | Anthropic |
-| 2026-12-16 | [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.22.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0) | Anthropic |
 <!-- highlights:end -->
 
 <p align="right"><a href="RELEASES.md"><b>All releases →</b></a></p>

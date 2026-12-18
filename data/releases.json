@@ -41,6 +41,12 @@
  ],
  "anthropics/claude-code": [
   {
+   "tag": "v2.1.352",
+   "date": "2026-12-17",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+   "pre": false
+  },
+  {
    "tag": "v2.1.351",
    "date": "2026-12-16",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
@@ -51,15 +57,15 @@
    "date": "2026-12-16",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
    "pre": false
-  },
-  {
-   "tag": "v2.1.349",
-   "date": "2026-12-16",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-   "pre": false
   }
  ],
  "anthropics/claude-agent-sdk-python": [
+  {
+   "tag": "v0.2.199",
+   "date": "2026-12-17",
+   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199",
+   "pre": false
+  },
   {
    "tag": "v0.2.198",
    "date": "2026-12-16",
@@ -70,12 +76,6 @@
    "tag": "v0.2.197",
    "date": "2026-12-16",
    "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.197",
-   "pre": false
-  },
-  {
-   "tag": "v0.2.196",
-   "date": "2026-12-16",
-   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.196",
    "pre": false
   }
  ],
@@ -101,21 +101,21 @@
  ],
  "modelcontextprotocol/typescript-sdk": [
   {
-   "tag": "v2.5.0",
-   "date": "2026-12-08",
-   "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0",
+   "tag": "v2.6.0",
+   "date": "2026-12-17",
+   "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0",
    "pre": false
   },
   {
-   "tag": "@modelcontextprotocol/server@2.5.0",
-   "date": "2026-12-08",
-   "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server%402.5.0",
+   "tag": "1.32.3",
+   "date": "2026-12-17",
+   "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/1.32.3",
    "pre": false
   },
   {
-   "tag": "@modelcontextprotocol/server-legacy@2.5.0",
-   "date": "2026-12-08",
-   "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server-legacy%402.5.0",
+   "tag": "@modelcontextprotocol/server@2.6.0",
+   "date": "2026-12-17",
+   "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server%402.6.0",
    "pre": false
   }
  ],
@@ -161,6 +161,12 @@
  ],
  "pytorch/pytorch": [
   {
+   "tag": "v2.16.0",
+   "date": "2026-12-17",
+   "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0",
+   "pre": false
+  },
+  {
    "tag": "v2.15.0",
    "date": "2026-10-28",
    "url": "https://github.com/pytorch/pytorch/releases/tag/v2.15.0",
@@ -170,12 +176,6 @@
    "tag": "v2.14.1",
    "date": "2026-09-30",
    "url": "https://github.com/pytorch/pytorch/releases/tag/v2.14.1",
-   "pre": false
-  },
-  {
-   "tag": "v2.14.0",
-   "date": "2026-09-02",
-   "url": "https://github.com/pytorch/pytorch/releases/tag/v2.14.0",
    "pre": false
   }
  ],
@@ -241,6 +241,12 @@
  ],
  "google/adk-python": [
   {
+   "tag": "v2.17.1",
+   "date": "2026-12-17",
+   "url": "https://github.com/google/adk-python/releases/tag/v2.17.1",
+   "pre": false
+  },
+  {
    "tag": "v2.17.0",
    "date": "2026-12-17",
    "url": "https://github.com/google/adk-python/releases/tag/v2.17.0",
@@ -250,12 +256,6 @@
    "tag": "v2.16.1",
    "date": "2026-12-09",
    "url": "https://github.com/google/adk-python/releases/tag/v2.16.1",
-   "pre": false
-  },
-  {
-   "tag": "v2.16.0",
-   "date": "2026-12-03",
-   "url": "https://github.com/google/adk-python/releases/tag/v2.16.0",
    "pre": false
   }
  ],
@@ -401,6 +401,12 @@
  ],
  "NVIDIA/NeMo": [
   {
+   "tag": "v3.1.0",
+   "date": "2026-12-17",
+   "url": "https://github.com/NVIDIA-NeMo/Speech/releases/tag/v3.1.0",
+   "pre": false
+  },
+  {
    "tag": "v3.0.0",
    "date": "2026-08-07",
    "url": "https://github.com/NVIDIA-NeMo/Speech/releases/tag/v3.0.0",
@@ -410,12 +416,6 @@
    "tag": "v2.7.3",
    "date": "2026-04-23",
    "url": "https://github.com/NVIDIA-NeMo/Speech/releases/tag/v2.7.3",
-   "pre": false
-  },
-  {
-   "tag": "v2.7.2",
-   "date": "2026-03-25",
-   "url": "https://github.com/NVIDIA-NeMo/Speech/releases/tag/v2.7.2",
    "pre": false
   }
  ],
@@ -481,6 +481,12 @@
  ],
  "ollama/ollama": [
   {
+   "tag": "v0.40.24-rc1",
+   "date": "2026-12-17",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
+   "pre": true
+  },
+  {
    "tag": "v0.40.23",
    "date": "2026-12-14",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
@@ -490,12 +496,6 @@
    "tag": "v0.40.22",
    "date": "2026-12-05",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-   "pre": false
-  },
-  {
-   "tag": "v0.40.21",
-   "date": "2026-12-04",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
    "pre": false
   }
  ],
