@@ -241,6 +241,12 @@
  ],
  "google/adk-python": [
   {
+   "tag": "v1.40.0",
+   "date": "2026-12-18",
+   "url": "https://github.com/google/adk-python/releases/tag/v1.40.0",
+   "pre": false
+  },
+  {
    "tag": "v2.17.1",
    "date": "2026-12-17",
    "url": "https://github.com/google/adk-python/releases/tag/v2.17.1",
@@ -250,12 +256,6 @@
    "tag": "v2.17.0",
    "date": "2026-12-17",
    "url": "https://github.com/google/adk-python/releases/tag/v2.17.0",
-   "pre": false
-  },
-  {
-   "tag": "v2.16.1",
-   "date": "2026-12-09",
-   "url": "https://github.com/google/adk-python/releases/tag/v2.16.1",
    "pre": false
   }
  ],
@@ -361,6 +361,12 @@
  ],
  "openai/openai-python": [
   {
+   "tag": "v3.73.0",
+   "date": "2026-12-18",
+   "url": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
+   "pre": false
+  },
+  {
    "tag": "v3.72.0",
    "date": "2026-12-16",
    "url": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
@@ -370,12 +376,6 @@
    "tag": "v3.71.0",
    "date": "2026-12-16",
    "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
-   "pre": false
-  },
-  {
-   "tag": "v3.70.0",
-   "date": "2026-12-16",
-   "url": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
    "pre": false
   }
  ],
@@ -481,10 +481,10 @@
  ],
  "ollama/ollama": [
   {
-   "tag": "v0.40.24-rc1",
+   "tag": "v0.40.24",
    "date": "2026-12-17",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
-   "pre": true
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+   "pre": false
   },
   {
    "tag": "v0.40.23",

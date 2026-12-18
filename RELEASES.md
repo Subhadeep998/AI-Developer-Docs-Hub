@@ -34,7 +34,7 @@
 | Project | Latest | Released | Earlier |
 |:--|:--|:--|:--|
 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | [**v3.11.1**](https://github.com/googleapis/python-genai/releases/tag/v3.11.1) | 2026-12-16 | [v3.11.0](https://github.com/googleapis/python-genai/releases/tag/v3.11.0) · [v3.10.0](https://github.com/googleapis/python-genai/releases/tag/v3.10.0) |
-| [google/adk-python](https://github.com/google/adk-python) | [**v2.17.1**](https://github.com/google/adk-python/releases/tag/v2.17.1) | 2026-12-17 | [v2.17.0](https://github.com/google/adk-python/releases/tag/v2.17.0) · [v2.16.1](https://github.com/google/adk-python/releases/tag/v2.16.1) |
+| [google/adk-python](https://github.com/google/adk-python) | [**v1.40.0**](https://github.com/google/adk-python/releases/tag/v1.40.0) | 2026-12-18 | [v2.17.1](https://github.com/google/adk-python/releases/tag/v2.17.1) · [v2.17.0](https://github.com/google/adk-python/releases/tag/v2.17.0) |
 | [jax-ml/jax](https://github.com/jax-ml/jax) | [**jax-v0.12.1**](https://github.com/jax-ml/jax/releases/tag/jax-v0.12.1) | 2026-11-18 | [jax-v0.12.0.1](https://github.com/jax-ml/jax/releases/tag/jax-v0.12.0.1) · [jax-v0.12.0](https://github.com/jax-ml/jax/releases/tag/jax-v0.12.0) |
 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | [**v2.22.0**](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) | 2026-11-30 | [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) · [v2.22.0-rc0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc0) |
 
@@ -54,7 +54,7 @@
 
 | Project | Latest | Released | Earlier |
 |:--|:--|:--|:--|
-| [openai/openai-python](https://github.com/openai/openai-python) | [**v3.72.0**](https://github.com/openai/openai-python/releases/tag/v3.72.0) | 2026-12-16 | [v3.71.0](https://github.com/openai/openai-python/releases/tag/v3.71.0) · [v3.70.0](https://github.com/openai/openai-python/releases/tag/v3.70.0) |
+| [openai/openai-python](https://github.com/openai/openai-python) | [**v3.73.0**](https://github.com/openai/openai-python/releases/tag/v3.73.0) | 2026-12-18 | [v3.72.0](https://github.com/openai/openai-python/releases/tag/v3.72.0) · [v3.71.0](https://github.com/openai/openai-python/releases/tag/v3.71.0) |
 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.7**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) 🧪 | 2026-12-14 | [v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) · [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) |
 
 <sub>Auto-updated 2026-12-18 from the GitHub API · 🧪 = pre-release</sub>
@@ -74,7 +74,7 @@
 |:--|:--|:--|:--|
 | [huggingface/transformers](https://github.com/huggingface/transformers) | [**v5.27.1**](https://github.com/huggingface/transformers/releases/tag/v5.27.1) | 2026-12-11 | [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) · [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) |
 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.4**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) | 2026-12-16 | [checkpoint==4.4.1](https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1) · [cli==0.5.2](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2) |
-| [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.24-rc1**](https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1) 🧪 | 2026-12-17 | [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23) · [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22) |
+| [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.24**](https://github.com/ollama/ollama/releases/tag/v0.40.24) | 2026-12-17 | [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23) · [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [**v0.35.0**](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) | 2026-12-08 | [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) · [v0.33.0rc3](https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3) |
 
 <sub>Auto-updated 2026-12-18 from the GitHub API · 🧪 = pre-release</sub>
