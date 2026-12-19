@@ -8,14 +8,14 @@
 
 | Project | Latest | Released | Earlier |
 |:--|:--|:--|:--|
-| [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.22.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0) | 2026-12-16 | [v2.21.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0) · [v2.20.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0) |
-| [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**vertex-sdk-v1.2.2**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2) | 2026-12-16 | [sdk-v1.22.0](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0) · [google-cloud-sdk-v1.2.2](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.2) |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.352**](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) | 2026-12-17 | [v2.1.351](https://github.com/anthropics/claude-code/releases/tag/v2.1.351) · [v2.1.350](https://github.com/anthropics/claude-code/releases/tag/v2.1.350) |
-| [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.199**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199) | 2026-12-17 | [v0.2.198](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.198) · [v0.2.197](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.197) |
-| [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | [**v2.3.0**](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) | 2026-10-02 | [v2.2.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.2.0) · [v1.30.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.0) |
+| [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.23.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0) | 2026-12-18 | [v2.22.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0) · [v2.21.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0) |
+| [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**sdk-v1.23.0**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0) | 2026-12-18 | [vertex-sdk-v1.2.2](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2) · [sdk-v1.22.0](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0) |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.353**](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) | 2026-12-18 | [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) · [v2.1.351](https://github.com/anthropics/claude-code/releases/tag/v2.1.351) |
+| [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.200**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.200) | 2026-12-18 | [v0.2.199](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199) · [v0.2.198](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.198) |
+| [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | [**v2.4.0**](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0) | 2026-12-18 | [v2.3.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) · [v2.2.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.2.0) |
 | [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | [**v2.6.0**](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0) | 2026-12-17 | [1.32.3](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/1.32.3) · [@modelcontextprotocol/server@2.6.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server%402.6.0) |
 
-<sub>Auto-updated 2026-12-18 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-19 from the GitHub API · 🧪 = pre-release</sub>
 
 ## Meta
 
@@ -27,18 +27,18 @@
 | [facebook/react](https://github.com/facebook/react) | [**v19.3.1**](https://github.com/react/react/releases/tag/v19.3.1) | 2026-10-14 | [v19.2.9](https://github.com/react/react/releases/tag/v19.2.9) · [v19.1.10](https://github.com/react/react/releases/tag/v19.1.10) |
 | [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | [**v1.16.1**](https://github.com/facebookresearch/faiss/releases/tag/v1.16.1) | 2026-12-04 | [v1.16.0](https://github.com/facebookresearch/faiss/releases/tag/v1.16.0) · [v1.15.1](https://github.com/facebookresearch/faiss/releases/tag/v1.15.1) |
 
-<sub>Auto-updated 2026-12-18 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-19 from the GitHub API · 🧪 = pre-release</sub>
 
 ## Google
 
 | Project | Latest | Released | Earlier |
 |:--|:--|:--|:--|
-| [googleapis/python-genai](https://github.com/googleapis/python-genai) | [**v3.11.1**](https://github.com/googleapis/python-genai/releases/tag/v3.11.1) | 2026-12-16 | [v3.11.0](https://github.com/googleapis/python-genai/releases/tag/v3.11.0) · [v3.10.0](https://github.com/googleapis/python-genai/releases/tag/v3.10.0) |
+| [googleapis/python-genai](https://github.com/googleapis/python-genai) | [**v3.12.0**](https://github.com/googleapis/python-genai/releases/tag/v3.12.0) | 2026-12-18 | [v3.11.1](https://github.com/googleapis/python-genai/releases/tag/v3.11.1) · [v3.11.0](https://github.com/googleapis/python-genai/releases/tag/v3.11.0) |
 | [google/adk-python](https://github.com/google/adk-python) | [**v1.40.0**](https://github.com/google/adk-python/releases/tag/v1.40.0) | 2026-12-18 | [v2.17.1](https://github.com/google/adk-python/releases/tag/v2.17.1) · [v2.17.0](https://github.com/google/adk-python/releases/tag/v2.17.0) |
 | [jax-ml/jax](https://github.com/jax-ml/jax) | [**jax-v0.12.1**](https://github.com/jax-ml/jax/releases/tag/jax-v0.12.1) | 2026-11-18 | [jax-v0.12.0.1](https://github.com/jax-ml/jax/releases/tag/jax-v0.12.0.1) · [jax-v0.12.0](https://github.com/jax-ml/jax/releases/tag/jax-v0.12.0) |
 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | [**v2.22.0**](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) | 2026-11-30 | [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) · [v2.22.0-rc0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc0) |
 
-<sub>Auto-updated 2026-12-18 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-19 from the GitHub API · 🧪 = pre-release</sub>
 
 ## Microsoft
 
@@ -48,16 +48,16 @@
 | [microsoft/autogen](https://github.com/microsoft/autogen) | [**python-v0.7.5**](https://github.com/microsoft/autogen/releases/tag/python-v0.7.5) | 2025-09-30 | [python-v0.7.4](https://github.com/microsoft/autogen/releases/tag/python-v0.7.4) · [python-v0.7.3](https://github.com/microsoft/autogen/releases/tag/python-v0.7.3) |
 | [microsoft/vscode](https://github.com/microsoft/vscode) | [**1.151.0**](https://github.com/microsoft/vscode/releases/tag/1.151.0) | 2026-12-15 | [1.150.0](https://github.com/microsoft/vscode/releases/tag/1.150.0) · [1.149.1](https://github.com/microsoft/vscode/releases/tag/1.149.1) |
 
-<sub>Auto-updated 2026-12-18 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-19 from the GitHub API · 🧪 = pre-release</sub>
 
 ## OpenAI
 
 | Project | Latest | Released | Earlier |
 |:--|:--|:--|:--|
-| [openai/openai-python](https://github.com/openai/openai-python) | [**v3.73.0**](https://github.com/openai/openai-python/releases/tag/v3.73.0) | 2026-12-18 | [v3.72.0](https://github.com/openai/openai-python/releases/tag/v3.72.0) · [v3.71.0](https://github.com/openai/openai-python/releases/tag/v3.71.0) |
-| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v1.0.0-alpha.7**](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) 🧪 | 2026-12-14 | [v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) · [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) |
+| [openai/openai-python](https://github.com/openai/openai-python) | [**v3.74.1**](https://github.com/openai/openai-python/releases/tag/v3.74.1) | 2026-12-18 | [v3.74.0](https://github.com/openai/openai-python/releases/tag/v3.74.0) · [v3.73.0](https://github.com/openai/openai-python/releases/tag/v3.73.0) |
+| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v0.28.0**](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0) | 2026-12-18 | [v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) · [v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) |
 
-<sub>Auto-updated 2026-12-18 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-19 from the GitHub API · 🧪 = pre-release</sub>
 
 ## NVIDIA
 
@@ -66,15 +66,15 @@
 | [NVIDIA/NeMo](https://github.com/NVIDIA/NeMo) | [**v3.1.0**](https://github.com/NVIDIA-NeMo/Speech/releases/tag/v3.1.0) | 2026-12-17 | [v3.0.0](https://github.com/NVIDIA-NeMo/Speech/releases/tag/v3.0.0) · [v2.7.3](https://github.com/NVIDIA-NeMo/Speech/releases/tag/v2.7.3) |
 | [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [**v1.4.0rc7**](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7) 🧪 | 2026-12-15 | [v1.4.0rc6](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6) · [v1.4.0rc5](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc5) |
 
-<sub>Auto-updated 2026-12-18 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-19 from the GitHub API · 🧪 = pre-release</sub>
 
 ## Open-source ecosystem
 
 | Project | Latest | Released | Earlier |
 |:--|:--|:--|:--|
 | [huggingface/transformers](https://github.com/huggingface/transformers) | [**v5.27.1**](https://github.com/huggingface/transformers/releases/tag/v5.27.1) | 2026-12-11 | [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) · [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) |
-| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.4**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) | 2026-12-16 | [checkpoint==4.4.1](https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1) · [cli==0.5.2](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2) |
+| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.5**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) | 2026-12-18 | [prebuilt==1.2.0](https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0) · [1.3.4](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) |
 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.24**](https://github.com/ollama/ollama/releases/tag/v0.40.24) | 2026-12-17 | [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23) · [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [**v0.35.0**](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) | 2026-12-08 | [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) · [v0.33.0rc3](https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3) |
 
-<sub>Auto-updated 2026-12-18 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-19 from the GitHub API · 🧪 = pre-release</sub>

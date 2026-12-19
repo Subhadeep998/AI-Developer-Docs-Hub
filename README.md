@@ -28,14 +28,14 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
-| 2026-12-18 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.73.0**](https://github.com/openai/openai-python/releases/tag/v3.73.0) | OpenAI |
+| 2026-12-18 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.74.1**](https://github.com/openai/openai-python/releases/tag/v3.74.1) | OpenAI |
+| 2026-12-18 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v0.28.0**](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0) | OpenAI |
+| 2026-12-18 | [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | [**v2.4.0**](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0) | Anthropic |
+| 2026-12-18 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.5**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) | Open-source ecosystem |
+| 2026-12-18 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | [**v3.12.0**](https://github.com/googleapis/python-genai/releases/tag/v3.12.0) | Google |
 | 2026-12-18 | [google/adk-python](https://github.com/google/adk-python) | [**v1.40.0**](https://github.com/google/adk-python/releases/tag/v1.40.0) | Google |
-| 2026-12-17 | [pytorch/pytorch](https://github.com/pytorch/pytorch) | [**v2.16.0**](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) | Meta |
-| 2026-12-17 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.24**](https://github.com/ollama/ollama/releases/tag/v0.40.24) | Open-source ecosystem |
-| 2026-12-17 | [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | [**v2.6.0**](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0) | Anthropic |
-| 2026-12-17 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.352**](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) | Anthropic |
-| 2026-12-17 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.199**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199) | Anthropic |
-| 2026-12-17 | [NVIDIA/NeMo](https://github.com/NVIDIA/NeMo) | [**v3.1.0**](https://github.com/NVIDIA-NeMo/Speech/releases/tag/v3.1.0) | NVIDIA |
+| 2026-12-18 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.353**](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) | Anthropic |
+| 2026-12-18 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.200**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.200) | Anthropic |
 <!-- highlights:end -->
 
 <p align="right"><a href="RELEASES.md"><b>All releases →</b></a></p>
