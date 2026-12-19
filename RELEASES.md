@@ -46,7 +46,7 @@
 |:--|:--|:--|:--|
 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | [**python-1.48.0**](https://github.com/microsoft/semantic-kernel/releases/tag/python-1.48.0) | 2026-12-08 | [dotnet-1.83.0](https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.83.0) · [dotnet-1.82.0](https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.82.0) |
 | [microsoft/autogen](https://github.com/microsoft/autogen) | [**python-v0.7.5**](https://github.com/microsoft/autogen/releases/tag/python-v0.7.5) | 2025-09-30 | [python-v0.7.4](https://github.com/microsoft/autogen/releases/tag/python-v0.7.4) · [python-v0.7.3](https://github.com/microsoft/autogen/releases/tag/python-v0.7.3) |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | [**1.151.0**](https://github.com/microsoft/vscode/releases/tag/1.151.0) | 2026-12-15 | [1.150.0](https://github.com/microsoft/vscode/releases/tag/1.150.0) · [1.149.1](https://github.com/microsoft/vscode/releases/tag/1.149.1) |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | [**1.151.1**](https://github.com/microsoft/vscode/releases/tag/1.151.1) | 2026-12-19 | [1.151.0](https://github.com/microsoft/vscode/releases/tag/1.151.0) · [1.150.0](https://github.com/microsoft/vscode/releases/tag/1.150.0) |
 
 <sub>Auto-updated 2026-12-19 from the GitHub API · 🧪 = pre-release</sub>
 
@@ -74,7 +74,7 @@
 |:--|:--|:--|:--|
 | [huggingface/transformers](https://github.com/huggingface/transformers) | [**v5.27.1**](https://github.com/huggingface/transformers/releases/tag/v5.27.1) | 2026-12-11 | [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) · [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) |
 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.5**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) | 2026-12-18 | [prebuilt==1.2.0](https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0) · [1.3.4](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) |
-| [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.24**](https://github.com/ollama/ollama/releases/tag/v0.40.24) | 2026-12-17 | [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23) · [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22) |
+| [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.25-rc0**](https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0) 🧪 | 2026-12-19 | [v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24) · [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [**v0.35.0**](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) | 2026-12-08 | [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) · [v0.33.0rc3](https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3) |
 
 <sub>Auto-updated 2026-12-19 from the GitHub API · 🧪 = pre-release</sub>
