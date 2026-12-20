@@ -28,7 +28,7 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
-| 2026-12-19 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.25-rc0**](https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0) | Open-source ecosystem |
+| 2026-12-19 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.25**](https://github.com/ollama/ollama/releases/tag/v0.40.25) | Open-source ecosystem |
 | 2026-12-19 | [microsoft/vscode](https://github.com/microsoft/vscode) | [**1.151.1**](https://github.com/microsoft/vscode/releases/tag/1.151.1) | Microsoft |
 | 2026-12-18 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.74.1**](https://github.com/openai/openai-python/releases/tag/v3.74.1) | OpenAI |
 | 2026-12-18 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v0.28.0**](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0) | OpenAI |
