@@ -28,6 +28,7 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
+| 2026-12-21 | [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [**v1.4.0rc8**](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc8) | NVIDIA |
 | 2026-12-19 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.25**](https://github.com/ollama/ollama/releases/tag/v0.40.25) | Open-source ecosystem |
 | 2026-12-19 | [microsoft/vscode](https://github.com/microsoft/vscode) | [**1.151.1**](https://github.com/microsoft/vscode/releases/tag/1.151.1) | Microsoft |
 | 2026-12-18 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.74.1**](https://github.com/openai/openai-python/releases/tag/v3.74.1) | OpenAI |
@@ -35,7 +36,6 @@
 | 2026-12-18 | [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | [**v2.4.0**](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0) | Anthropic |
 | 2026-12-18 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.5**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) | Open-source ecosystem |
 | 2026-12-18 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | [**v3.12.0**](https://github.com/googleapis/python-genai/releases/tag/v3.12.0) | Google |
-| 2026-12-18 | [google/adk-python](https://github.com/google/adk-python) | [**v1.40.0**](https://github.com/google/adk-python/releases/tag/v1.40.0) | Google |
 <!-- highlights:end -->
 
 <p align="right"><a href="RELEASES.md"><b>All releases →</b></a></p>

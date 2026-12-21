@@ -64,7 +64,7 @@
 | Project | Latest | Released | Earlier |
 |:--|:--|:--|:--|
 | [NVIDIA/NeMo](https://github.com/NVIDIA/NeMo) | [**v3.1.0**](https://github.com/NVIDIA-NeMo/Speech/releases/tag/v3.1.0) | 2026-12-17 | [v3.0.0](https://github.com/NVIDIA-NeMo/Speech/releases/tag/v3.0.0) · [v2.7.3](https://github.com/NVIDIA-NeMo/Speech/releases/tag/v2.7.3) |
-| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [**v1.4.0rc7**](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7) 🧪 | 2026-12-15 | [v1.4.0rc6](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6) · [v1.4.0rc5](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc5) |
+| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [**v1.4.0rc8**](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc8) 🧪 | 2026-12-21 | [v1.4.0rc7](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7) · [v1.4.0rc6](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6) |
 
 <sub>Auto-updated 2026-12-21 from the GitHub API · 🧪 = pre-release</sub>
 

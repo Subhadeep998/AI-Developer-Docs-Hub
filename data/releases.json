@@ -421,6 +421,12 @@
  ],
  "NVIDIA/TensorRT-LLM": [
   {
+   "tag": "v1.4.0rc8",
+   "date": "2026-12-21",
+   "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc8",
+   "pre": true
+  },
+  {
    "tag": "v1.4.0rc7",
    "date": "2026-12-15",
    "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7",
@@ -430,12 +436,6 @@
    "tag": "v1.4.0rc6",
    "date": "2026-12-09",
    "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6",
-   "pre": true
-  },
-  {
-   "tag": "v1.4.0rc5",
-   "date": "2026-12-02",
-   "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc5",
    "pre": true
   }
  ],
