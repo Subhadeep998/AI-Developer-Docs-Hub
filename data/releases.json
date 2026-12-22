@@ -1,6 +1,12 @@
 {
  "anthropics/anthropic-sdk-python": [
   {
+   "tag": "v2.24.0",
+   "date": "2026-12-21",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+   "pre": false
+  },
+  {
    "tag": "v2.23.0",
    "date": "2026-12-18",
    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
@@ -11,35 +17,35 @@
    "date": "2026-12-16",
    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
    "pre": false
-  },
-  {
-   "tag": "v2.21.0",
-   "date": "2026-12-14",
-   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
-   "pre": false
   }
  ],
  "anthropics/anthropic-sdk-typescript": [
   {
-   "tag": "sdk-v1.23.0",
-   "date": "2026-12-18",
-   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
+   "tag": "sdk-v1.24.0",
+   "date": "2026-12-21",
+   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0",
    "pre": false
   },
   {
-   "tag": "vertex-sdk-v1.2.2",
-   "date": "2026-12-16",
-   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2",
+   "tag": "bedrock-sdk-v1.4.1",
+   "date": "2026-12-21",
+   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.1",
    "pre": false
   },
   {
-   "tag": "sdk-v1.22.0",
-   "date": "2026-12-16",
-   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0",
+   "tag": "aws-sdk-v1.2.3",
+   "date": "2026-12-21",
+   "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.3",
    "pre": false
   }
  ],
  "anthropics/claude-code": [
+  {
+   "tag": "v2.1.354",
+   "date": "2026-12-21",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+   "pre": false
+  },
   {
    "tag": "v2.1.353",
    "date": "2026-12-18",
@@ -51,15 +57,15 @@
    "date": "2026-12-17",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
    "pre": false
-  },
-  {
-   "tag": "v2.1.351",
-   "date": "2026-12-16",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
-   "pre": false
   }
  ],
  "anthropics/claude-agent-sdk-python": [
+  {
+   "tag": "v0.2.201",
+   "date": "2026-12-21",
+   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.201",
+   "pre": false
+  },
   {
    "tag": "v0.2.200",
    "date": "2026-12-18",
@@ -71,31 +77,25 @@
    "date": "2026-12-17",
    "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199",
    "pre": false
-  },
-  {
-   "tag": "v0.2.198",
-   "date": "2026-12-16",
-   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.198",
-   "pre": false
   }
  ],
  "modelcontextprotocol/python-sdk": [
   {
+   "tag": "v2.4.1",
+   "date": "2026-12-21",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1",
+   "pre": false
+  },
+  {
+   "tag": "v1.30.1",
+   "date": "2026-12-21",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1",
+   "pre": false
+  },
+  {
    "tag": "v2.4.0",
    "date": "2026-12-18",
    "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
-   "pre": false
-  },
-  {
-   "tag": "v2.3.0",
-   "date": "2026-10-02",
-   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0",
-   "pre": false
-  },
-  {
-   "tag": "v2.2.0",
-   "date": "2026-09-07",
-   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.2.0",
    "pre": false
   }
  ],
@@ -261,6 +261,12 @@
  ],
  "jax-ml/jax": [
   {
+   "tag": "jax-v0.12.2",
+   "date": "2026-12-21",
+   "url": "https://github.com/jax-ml/jax/releases/tag/jax-v0.12.2",
+   "pre": false
+  },
+  {
    "tag": "jax-v0.12.1",
    "date": "2026-11-18",
    "url": "https://github.com/jax-ml/jax/releases/tag/jax-v0.12.1",
@@ -270,12 +276,6 @@
    "tag": "jax-v0.12.0.1",
    "date": "2026-10-22",
    "url": "https://github.com/jax-ml/jax/releases/tag/jax-v0.12.0.1",
-   "pre": false
-  },
-  {
-   "tag": "jax-v0.12.0",
-   "date": "2026-10-19",
-   "url": "https://github.com/jax-ml/jax/releases/tag/jax-v0.12.0",
    "pre": false
   }
  ],
@@ -381,6 +381,12 @@
  ],
  "openai/openai-agents-python": [
   {
+   "tag": "v0.29.0",
+   "date": "2026-12-21",
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+   "pre": false
+  },
+  {
    "tag": "v0.28.0",
    "date": "2026-12-18",
    "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
@@ -390,12 +396,6 @@
    "tag": "v1.0.0-alpha.7",
    "date": "2026-12-14",
    "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7",
-   "pre": true
-  },
-  {
-   "tag": "v1.0.0-alpha.6",
-   "date": "2026-12-09",
-   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
    "pre": true
   }
  ],
