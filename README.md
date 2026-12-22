@@ -28,14 +28,14 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
+| 2026-12-22 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | [**v2.22.1**](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) | Google |
+| 2026-12-22 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.355**](https://github.com/anthropics/claude-code/releases/tag/v2.1.355) | Anthropic |
+| 2026-12-22 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.202**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.202) | Anthropic |
 | 2026-12-21 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v0.29.0**](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0) | OpenAI |
 | 2026-12-21 | [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | [**v2.4.1**](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1) | Anthropic |
 | 2026-12-21 | [jax-ml/jax](https://github.com/jax-ml/jax) | [**jax-v0.12.2**](https://github.com/jax-ml/jax/releases/tag/jax-v0.12.2) | Google |
-| 2026-12-21 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.354**](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) | Anthropic |
-| 2026-12-21 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.201**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.201) | Anthropic |
 | 2026-12-21 | [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**sdk-v1.24.0**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0) | Anthropic |
 | 2026-12-21 | [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.24.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0) | Anthropic |
-| 2026-12-21 | [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [**v1.4.0rc8**](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc8) | NVIDIA |
 <!-- highlights:end -->
 
 <p align="right"><a href="RELEASES.md"><b>All releases →</b></a></p>

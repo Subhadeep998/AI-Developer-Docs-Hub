@@ -41,6 +41,12 @@
  ],
  "anthropics/claude-code": [
   {
+   "tag": "v2.1.355",
+   "date": "2026-12-22",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+   "pre": false
+  },
+  {
    "tag": "v2.1.354",
    "date": "2026-12-21",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
@@ -51,15 +57,15 @@
    "date": "2026-12-18",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
    "pre": false
-  },
-  {
-   "tag": "v2.1.352",
-   "date": "2026-12-17",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-   "pre": false
   }
  ],
  "anthropics/claude-agent-sdk-python": [
+  {
+   "tag": "v0.2.202",
+   "date": "2026-12-22",
+   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.202",
+   "pre": false
+  },
   {
    "tag": "v0.2.201",
    "date": "2026-12-21",
@@ -70,12 +76,6 @@
    "tag": "v0.2.200",
    "date": "2026-12-18",
    "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.200",
-   "pre": false
-  },
-  {
-   "tag": "v0.2.199",
-   "date": "2026-12-17",
-   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199",
    "pre": false
   }
  ],
@@ -281,6 +281,12 @@
  ],
  "tensorflow/tensorflow": [
   {
+   "tag": "v2.22.1",
+   "date": "2026-12-22",
+   "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1",
+   "pre": false
+  },
+  {
    "tag": "v2.22.0",
    "date": "2026-11-30",
    "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0",
@@ -290,12 +296,6 @@
    "tag": "v2.22.0-rc1",
    "date": "2026-11-17",
    "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1",
-   "pre": true
-  },
-  {
-   "tag": "v2.22.0-rc0",
-   "date": "2026-09-24",
-   "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc0",
    "pre": true
   }
  ],
