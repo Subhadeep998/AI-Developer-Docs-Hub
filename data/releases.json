@@ -41,6 +41,12 @@
  ],
  "anthropics/claude-code": [
   {
+   "tag": "v2.1.357",
+   "date": "2026-12-23",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+   "pre": false
+  },
+  {
    "tag": "v2.1.356",
    "date": "2026-12-22",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
@@ -51,15 +57,15 @@
    "date": "2026-12-22",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
    "pre": false
-  },
-  {
-   "tag": "v2.1.354",
-   "date": "2026-12-21",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-   "pre": false
   }
  ],
  "anthropics/claude-agent-sdk-python": [
+  {
+   "tag": "v0.2.204",
+   "date": "2026-12-23",
+   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.204",
+   "pre": false
+  },
   {
    "tag": "v0.2.203",
    "date": "2026-12-22",
@@ -70,12 +76,6 @@
    "tag": "v0.2.202",
    "date": "2026-12-22",
    "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.202",
-   "pre": false
-  },
-  {
-   "tag": "v0.2.201",
-   "date": "2026-12-21",
-   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.201",
    "pre": false
   }
  ],
@@ -361,6 +361,12 @@
  ],
  "openai/openai-python": [
   {
+   "tag": "v3.76.1",
+   "date": "2026-12-23",
+   "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
+   "pre": false
+  },
+  {
    "tag": "v3.76.0",
    "date": "2026-12-23",
    "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
@@ -370,12 +376,6 @@
    "tag": "v3.75.0",
    "date": "2026-12-22",
    "url": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
-   "pre": false
-  },
-  {
-   "tag": "v3.74.1",
-   "date": "2026-12-18",
-   "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
    "pre": false
   }
  ],

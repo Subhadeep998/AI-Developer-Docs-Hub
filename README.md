@@ -28,11 +28,11 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
-| 2026-12-23 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.76.0**](https://github.com/openai/openai-python/releases/tag/v3.76.0) | OpenAI |
+| 2026-12-23 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.76.1**](https://github.com/openai/openai-python/releases/tag/v3.76.1) | OpenAI |
+| 2026-12-23 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.357**](https://github.com/anthropics/claude-code/releases/tag/v2.1.357) | Anthropic |
+| 2026-12-23 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.204**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.204) | Anthropic |
 | 2026-12-22 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | [**v2.22.1**](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) | Google |
 | 2026-12-22 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.6**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.6) | Open-source ecosystem |
-| 2026-12-22 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.356**](https://github.com/anthropics/claude-code/releases/tag/v2.1.356) | Anthropic |
-| 2026-12-22 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.203**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.203) | Anthropic |
 | 2026-12-22 | [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**vertex-sdk-v1.2.3**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3) | Anthropic |
 | 2026-12-22 | [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [**v2.25.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0) | Anthropic |
 | 2026-12-21 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v0.29.0**](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0) | OpenAI |
