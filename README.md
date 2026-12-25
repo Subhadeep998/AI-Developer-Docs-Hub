@@ -29,7 +29,7 @@
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
 | 2026-12-24 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v0.30.0**](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) | OpenAI |
-| 2026-12-24 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.26-rc1**](https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1) | Open-source ecosystem |
+| 2026-12-24 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.26**](https://github.com/ollama/ollama/releases/tag/v0.40.26) | Open-source ecosystem |
 | 2026-12-24 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.358**](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) | Anthropic |
 | 2026-12-24 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.205**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.205) | Anthropic |
 | 2026-12-23 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.76.1**](https://github.com/openai/openai-python/releases/tag/v3.76.1) | OpenAI |
