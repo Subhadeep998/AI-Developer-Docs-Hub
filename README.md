@@ -28,6 +28,7 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
+| 2026-12-25 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [**v0.36.0**](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) | Open-source ecosystem |
 | 2026-12-24 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v0.30.0**](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) | OpenAI |
 | 2026-12-24 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.26**](https://github.com/ollama/ollama/releases/tag/v0.40.26) | Open-source ecosystem |
 | 2026-12-24 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.358**](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) | Anthropic |
@@ -35,7 +36,6 @@
 | 2026-12-23 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.76.1**](https://github.com/openai/openai-python/releases/tag/v3.76.1) | OpenAI |
 | 2026-12-22 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | [**v2.22.1**](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) | Google |
 | 2026-12-22 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**1.3.6**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.6) | Open-source ecosystem |
-| 2026-12-22 | [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | [**vertex-sdk-v1.2.3**](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3) | Anthropic |
 <!-- highlights:end -->
 
 <p align="right"><a href="RELEASES.md"><b>All releases →</b></a></p>
