@@ -15,7 +15,7 @@
 | [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | [**v2.4.1**](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1) | 2026-12-21 | [v2.4.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0) · [v2.3.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) |
 | [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | [**v2.6.0**](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0) | 2026-12-17 | [1.32.3](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/1.32.3) · [@modelcontextprotocol/server@2.6.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server%402.6.0) |
 
-<sub>Auto-updated 2026-12-25 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-26 from the GitHub API · 🧪 = pre-release</sub>
 
 ## Meta
 
@@ -27,7 +27,7 @@
 | [facebook/react](https://github.com/facebook/react) | [**v19.3.1**](https://github.com/react/react/releases/tag/v19.3.1) | 2026-10-14 | [v19.2.9](https://github.com/react/react/releases/tag/v19.2.9) · [v19.1.10](https://github.com/react/react/releases/tag/v19.1.10) |
 | [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | [**v1.16.1**](https://github.com/facebookresearch/faiss/releases/tag/v1.16.1) | 2026-12-04 | [v1.16.0](https://github.com/facebookresearch/faiss/releases/tag/v1.16.0) · [v1.15.1](https://github.com/facebookresearch/faiss/releases/tag/v1.15.1) |
 
-<sub>Auto-updated 2026-12-25 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-26 from the GitHub API · 🧪 = pre-release</sub>
 
 ## Google
 
@@ -38,7 +38,7 @@
 | [jax-ml/jax](https://github.com/jax-ml/jax) | [**jax-v0.12.2**](https://github.com/jax-ml/jax/releases/tag/jax-v0.12.2) | 2026-12-21 | [jax-v0.12.1](https://github.com/jax-ml/jax/releases/tag/jax-v0.12.1) · [jax-v0.12.0.1](https://github.com/jax-ml/jax/releases/tag/jax-v0.12.0.1) |
 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | [**v2.22.1**](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) | 2026-12-22 | [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) · [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) |
 
-<sub>Auto-updated 2026-12-25 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-26 from the GitHub API · 🧪 = pre-release</sub>
 
 ## Microsoft
 
@@ -48,7 +48,7 @@
 | [microsoft/autogen](https://github.com/microsoft/autogen) | [**python-v0.7.5**](https://github.com/microsoft/autogen/releases/tag/python-v0.7.5) | 2025-09-30 | [python-v0.7.4](https://github.com/microsoft/autogen/releases/tag/python-v0.7.4) · [python-v0.7.3](https://github.com/microsoft/autogen/releases/tag/python-v0.7.3) |
 | [microsoft/vscode](https://github.com/microsoft/vscode) | [**1.151.1**](https://github.com/microsoft/vscode/releases/tag/1.151.1) | 2026-12-19 | [1.151.0](https://github.com/microsoft/vscode/releases/tag/1.151.0) · [1.150.0](https://github.com/microsoft/vscode/releases/tag/1.150.0) |
 
-<sub>Auto-updated 2026-12-25 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-26 from the GitHub API · 🧪 = pre-release</sub>
 
 ## OpenAI
 
@@ -57,7 +57,7 @@
 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.76.1**](https://github.com/openai/openai-python/releases/tag/v3.76.1) | 2026-12-23 | [v3.76.0](https://github.com/openai/openai-python/releases/tag/v3.76.0) · [v3.75.0](https://github.com/openai/openai-python/releases/tag/v3.75.0) |
 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v0.30.0**](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) | 2026-12-24 | [v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0) · [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0) |
 
-<sub>Auto-updated 2026-12-25 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-26 from the GitHub API · 🧪 = pre-release</sub>
 
 ## NVIDIA
 
@@ -66,7 +66,7 @@
 | [NVIDIA/NeMo](https://github.com/NVIDIA/NeMo) | [**v3.1.0**](https://github.com/NVIDIA-NeMo/Speech/releases/tag/v3.1.0) | 2026-12-17 | [v3.0.0](https://github.com/NVIDIA-NeMo/Speech/releases/tag/v3.0.0) · [v2.7.3](https://github.com/NVIDIA-NeMo/Speech/releases/tag/v2.7.3) |
 | [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [**v1.4.0rc8**](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc8) 🧪 | 2026-12-21 | [v1.4.0rc7](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7) · [v1.4.0rc6](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6) |
 
-<sub>Auto-updated 2026-12-25 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-26 from the GitHub API · 🧪 = pre-release</sub>
 
 ## Open-source ecosystem
 
@@ -77,4 +77,4 @@
 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.26**](https://github.com/ollama/ollama/releases/tag/v0.40.26) | 2026-12-24 | [v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25) · [v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [**v0.36.0**](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) | 2026-12-25 | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) · [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) |
 
-<sub>Auto-updated 2026-12-25 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-26 from the GitHub API · 🧪 = pre-release</sub>

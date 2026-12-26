@@ -19,7 +19,7 @@
 | [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | [**v2.4.1**](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1) | 2026-12-21 | [v2.4.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0) · [v2.3.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) |
 | [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | [**v2.6.0**](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0) | 2026-12-17 | [1.32.3](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/1.32.3) · [@modelcontextprotocol/server@2.6.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server%402.6.0) |
 
-<sub>Auto-updated 2026-12-25 from the GitHub API · 🧪 = pre-release</sub>
+<sub>Auto-updated 2026-12-26 from the GitHub API · 🧪 = pre-release</sub>
 <!-- releases:end -->
 
 **Official changelogs** — [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview) · [Claude Code CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) · [Claude apps release notes](https://support.claude.com/en/articles/12138966-release-notes)
