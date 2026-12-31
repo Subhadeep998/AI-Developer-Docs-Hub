@@ -28,13 +28,13 @@
 <!-- highlights:start -->
 | Released | Project | Version | Provider |
 |:--|:--|:--|:--|
+| 2026-12-30 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.77.0**](https://github.com/openai/openai-python/releases/tag/v3.77.0) | OpenAI |
 | 2026-12-29 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | [**checkpointpostgres==3.3.1**](https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1) | Open-source ecosystem |
 | 2026-12-25 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [**v0.36.0**](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) | Open-source ecosystem |
 | 2026-12-24 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | [**v0.30.0**](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) | OpenAI |
 | 2026-12-24 | [ollama/ollama](https://github.com/ollama/ollama) | [**v0.40.26**](https://github.com/ollama/ollama/releases/tag/v0.40.26) | Open-source ecosystem |
 | 2026-12-24 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | [**v2.1.358**](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) | Anthropic |
 | 2026-12-24 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | [**v0.2.205**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.205) | Anthropic |
-| 2026-12-23 | [openai/openai-python](https://github.com/openai/openai-python) | [**v3.76.1**](https://github.com/openai/openai-python/releases/tag/v3.76.1) | OpenAI |
 | 2026-12-22 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | [**v2.22.1**](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) | Google |
 <!-- highlights:end -->
 
